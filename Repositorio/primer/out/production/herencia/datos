@@ -1,0 +1,6 @@
+-puede tener varias herencias, como qn dice una padre puede tener michos hijos.
+-Las clases que no sirven para herencias se ponen abstract y se ponen los atributos en protected(Se refiere que si el clase es la que da
+la herencia se coloca abstract y no sirviria para crear mas objectos).
+-Al usar abstract no se pueden crear una lista de ese atributo.
+
+Una Clase abstract se hace como si fuera un enum <<enum>>
